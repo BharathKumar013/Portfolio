@@ -45,19 +45,19 @@ const Contact = () => {
     {
       icon: <Mail size={24} />,
       title: 'Email',
-      value: 'bharath.kumar@email.com',
-      href: 'mailto:bharath.kumar@email.com'
+      value: 'bharathsivakanthh@gmail.com',
+      href: 'mailto:bharathsivakanthh@gmail.com'
     },
     {
       icon: <Phone size={24} />,
       title: 'Phone',
-      value: '+1 (555) 123-4567',
-      href: 'tel:+15551234567'
+      value: '+91 9344352767',
+      href: 'tel:+919344352767'
     },
     {
       icon: <MapPin size={24} />,
       title: 'Location',
-      value: 'City, State, Country',
+      value: 'Rameswaram, TamilNadu, India',
       href: '#'
     }
   ];
@@ -293,3 +293,4 @@ const Contact = () => {
 };
 
 export default Contact;
+
